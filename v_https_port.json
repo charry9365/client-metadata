@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/charry9365/client-metadata@main/v_https_port.json", "client_name": "Claude Code", "redirect_uris": ["http://localhost:33418/callback", "https://example.org:8443/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
